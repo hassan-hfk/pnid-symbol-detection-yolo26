@@ -1,0 +1,8 @@
+class,mAP50,mAP50-95
+valve,0.995,0.989
+general,0.992,0.982
+instrumentation,0.995,0.986
+arrow,0.995,0.878
+tank,0.985,0.982
+pump,0.893,0.893
+inlet/outlet,0.995,0.955
